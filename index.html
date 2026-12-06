@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LaserWith® — Growth Systems for Laser Practices</title>
+<meta name="description" content="LaserWith builds content, software and real-time automation for Fotona partners and laser practices in dental, aesthetic and regenerative care." />
+<meta name="theme-color" content="#ffffff" />
+<meta name="color-scheme" content="light" />
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="vendor/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="vendor/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="modulepreload" href="vendor/three.module.js" />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg stroke='%232459d6' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M32 10v44M12.9 21v22M51.1 21v22' transform='rotate(0 32 32)'/%3E%3Cpath d='M32 10v44' transform='rotate(60 32 32)'/%3E%3Cpath d='M32 10v44' transform='rotate(120 32 32)'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='5' fill='%2316357f'/%3E%3C/svg%3E" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ══ Preloader ══ -->
+<div id="preloader" aria-hidden="true">
+  <div class="pl-inner">
+    <img id="pl-mark" fetchpriority="high" width="88" height="88" alt=""
+      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg stroke='%232459d6' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M48 14v68'/%3E%3Cpath d='M48 14v68' transform='rotate(60 48 48)'/%3E%3Cpath d='M48 14v68' transform='rotate(120 48 48)'/%3E%3C/g%3E%3Cg fill='%232459d6'%3E%3Ccircle cx='48' cy='14' r='4.6'/%3E%3Ccircle cx='48' cy='82' r='4.6'/%3E%3Ccircle cx='18.6' cy='31' r='4.6'/%3E%3Ccircle cx='77.4' cy='65' r='4.6'/%3E%3Ccircle cx='18.6' cy='65' r='4.6'/%3E%3Ccircle cx='77.4' cy='31' r='4.6'/%3E%3C/g%3E%3Ccircle cx='48' cy='48' r='7' fill='%232459d6'/%3E%3C/svg%3E" />
+    <div class="pl-word">Laser<b>With</b><span class="tm">®</span></div>
+    <div class="pl-count" id="pl-count">
+      <span class="pp-digit"><span class="pp-strip" data-d="h">0123456789</span></span><span class="pp-digit"><span class="pp-strip" data-d="t">0123456789</span></span><span class="pp-digit"><span class="pp-strip" data-d="o">0123456789</span></span><span class="pl-pct">%</span>
+    </div>
+    <div class="pl-bar"><i id="pl-bar-fill"></i></div>
+  </div>
+  <div class="pl-veil"></div>
+</div>
+
+<!-- ══ World + grade ══ -->
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="grade" aria-hidden="true"></div>
+
+<!-- ══ Fixed chrome ══ -->
+<header id="hd">
+  <a class="wordmark" href="#top" data-scrollto="hero" aria-label="LaserWith — back to top">Laser<b>With</b><span class="tm">™</span></a>
+  <div class="hd-hud" aria-hidden="true"><span id="hud-num">00</span><span class="hud-sep">/</span><span>07</span></div>
+  <a class="hd-cta" href="#contact" data-scrollto="footer">Consultation call</a>
+  <i id="hd-progress" aria-hidden="true"></i>
+</header>
+<div id="chrome" aria-hidden="true">
+  <i class="cm cm-tl"></i><i class="cm cm-tr"></i><i class="cm cm-bl"></i><i class="cm cm-br"></i>
+</div>
+<div id="cursor" aria-hidden="true"><div class="c-dot"></div><div class="c-ring"></div></div>
+
+<!-- ══ Content ══ -->
+<div id="scrollwrap">
+<main id="main">
+
+  <!-- HERO -->
+  <section class="sec" id="hero" data-zone="hero" data-num="00">
+    <div class="hero-atmosphere" aria-hidden="true">
+      <i class="hero-orbit hero-orbit-a"></i><i class="hero-orbit hero-orbit-b"></i><i class="hero-orbit hero-orbit-c"></i>
+      <i class="hero-spark hero-spark-a"></i><i class="hero-spark hero-spark-b"></i><i class="hero-spark hero-spark-c"></i><i class="hero-spark hero-spark-d"></i>
+    </div>
+    <div class="hero-cross" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="kicker hero-kicker" data-rv><i class="hero-status" aria-hidden="true"></i>For Fotona partners &amp; laser practices</p>
+      <h1 class="display" id="hero-title"><span data-split>We help you</span><br /><span data-split>heal more people.</span></h1>
+      <p class="hero-statement" data-rv>The laser is just the beginning.</p>
+      <p class="lede hero-lede" data-rv>Content. Software. Live signals.</p>
+      <div class="hero-ctas" data-rv>
+        <a class="pill pill-solid" href="#contact" data-scrollto="footer" data-mag>Consultation call</a>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span class="cue-label">Scroll</span><span class="cue-ticks"><i></i><i></i><i></i></span></div>
+  </section>
+
+  <!-- 01 OPPORTUNITY -->
+  <section class="sec chapter" id="front" data-zone="front" data-num="01">
+    <span class="ghost-num" aria-hidden="true">01</span>
+    <div class="ch-head">
+      <p class="ch-eyebrow" data-rv><span class="ch-n">01</span>The opportunity</p>
+      <h2 class="ch-title" data-split>Your laser can do more than treat.</h2>
+      <p class="ch-sub" data-rv>When patients understand what is possible, demand follows. We build the ecosystem that makes that happen.</p>
+    </div>
+    <div class="cards" id="front-cards">
+      <article class="card" data-art="pulse">
+        <div class="card-art"><canvas role="img" aria-label="Generative laser pulse waveform"></canvas></div>
+        <div class="card-cap"><h3>Make the complex clear.</h3><p>Content that turns clinical expertise into patient confidence.</p></div>
+      </article>
+      <article class="card" data-art="matrix">
+        <div class="card-art"><canvas role="img" aria-label="Generative dot matrix arcs"></canvas></div>
+        <div class="card-cap"><h3>Be where it matters.</h3><p>One story, delivered across the channels your patients already use.</p></div>
+      </article>
+      <article class="card" data-art="funnel">
+        <div class="card-art"><canvas role="img" aria-label="Generative converging node paths"></canvas></div>
+        <div class="card-cap"><h3>See what moves people.</h3><p>Live signals reveal what earns attention—and what creates action.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 02 INSIGHTS -->
+  <section class="sec chapter" id="insights" data-zone="insights" data-num="02">
+    <span class="ghost-num" aria-hidden="true">02</span>
+    <div class="ch-head">
+      <p class="ch-eyebrow" data-rv><span class="ch-n">02</span>Content that compounds</p>
+      <h2 class="ch-title" data-split>One clinical insight. Everywhere.</h2>
+      <p class="ch-sub" data-rv>We turn one expert conversation into a content system that keeps working long after it is published.</p>
+    </div>
+    <ul class="chips" data-rv role="list">
+      <li><a class="chip" href="#insights" data-mag>Dental laser care</a></li>
+      <li><a class="chip" href="#insights" data-mag>Aesthetic medicine</a></li>
+      <li><a class="chip" href="#insights" data-mag>Regenerative care</a></li>
+      <li><a class="chip" href="#insights" data-mag>Clinical education</a></li>
+      <li><a class="chip" href="#insights" data-mag>Practice growth</a></li>
+    </ul>
+    <div class="hairline glow-line" data-rv aria-hidden="true"></div>
+    <div class="ins-grid">
+      <article class="art-card" data-rv aria-label="Anatomy of a LaserWith article">
+        <p class="mini-label">The system</p>
+        <div class="art-card-art"><canvas role="img" aria-label="Generative editorial header art"></canvas></div>
+        <h3>Clinically fluent. Ready to travel.</h3>
+        <p class="art-meta">Expert-led · Reviewable · Always current</p>
+        <ul class="art-list" role="list">
+          <li>Built around real questions</li>
+          <li>Designed for discovery</li>
+          <li>Made to start the right conversation</li>
+        </ul>
+      </article>
+      <div class="flow-wrap" data-rv>
+        <p class="mini-label">One insight. Five channels.</p>
+        <canvas id="flow-canvas" role="img" aria-label="Diagram: expertise repurposed into video, articles, email, social and automation"></canvas>
+        <p class="flow-note">The same insight becomes video, articles, email, social and automation. One source. More momentum.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 FOTONA — set piece -->
+  <section class="sec setpiece" id="fotona" data-zone="fotona" data-num="03">
+    <div class="sp-stage" id="sp-stage">
+      <div class="sp-frame" id="sp-frame">
+        <canvas class="sp-backdrop" id="sp-backdrop" aria-hidden="true"></canvas>
+        <canvas class="sp-gl" id="sp-gl" role="img" aria-label="A prism refracting a laser beam — the Fotona growth system"></canvas>
+        <div class="sp-copy" id="sp-copy">
+          <p class="ch-eyebrow"><span class="ch-n">03</span>Built for Fotona &amp; practices</p>
+          <h2 class="ch-title-s">The laser opens the door. The ecosystem builds the practice.</h2>
+          <p class="ch-sub">We connect the science, the story and the next step—so a device purchase becomes durable patient demand.</p>
+        </div>
+        <div class="sp-rail" id="sp-rail">
+          <p class="mini-label rail-label">The growth system</p>
+          <ol class="rail" role="list">
+            <li><i>01</i>The opportunity</li>
+            <li><i>02</i>Clinical authority</li>
+            <li><i>03</i>Content engine</li>
+            <li><i>04</i>Patient journey</li>
+            <li><i>05</i>Live data</li>
+            <li><i>06</i>Automation</li>
+            <li><i>07</i>Growth plan</li>
+          </ol>
+          <i class="rail-line" id="rail-line" aria-hidden="true"></i>
+        </div>
+        <p class="sp-fine" id="sp-fine">Every decision becomes clearer when performance is visible in real time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYSTEM band 04–06 -->
+  <section class="sec band" id="backend" data-zone="backend" data-num="04">
+    <div class="band-inner">
+      <p class="kicker band-kicker" data-rv>Behind the scenes</p>
+      <h2 class="ch-title" data-split>Less guessing. More signal.</h2>
+      <p class="ch-sub band-sub" data-rv>Content, software and automation operate as one system. You see what is working while it is working.</p>
+      <div class="rows">
+        <article class="row" data-rv>
+          <span class="row-node" aria-hidden="true"><b>04</b></span>
+          <div class="row-body">
+            <h3>Content that earns attention.</h3>
+            <p>We turn your expertise into useful, consistent education your audience wants to keep.</p>
+          </div>
+          <div class="row-art" data-art="rowflow"><canvas role="img" aria-label="Schematic: content blocks flowing through a publishing pipeline"></canvas></div>
+        </article>
+        <article class="row" data-rv>
+          <span class="row-node" aria-hidden="true"><b>05</b></span>
+          <div class="row-body">
+            <h3>What patients respond to.</h3>
+            <p>Real-time data shows what attracts attention, starts conversations and drives consultations.</p>
+          </div>
+          <div class="row-art" data-art="rowwave"><canvas role="img" aria-label="Schematic: measurement waveform over rising bars"></canvas></div>
+        </article>
+        <article class="row" data-rv>
+          <span class="row-node" aria-hidden="true"><b>06</b></span>
+          <div class="row-body">
+            <h3>Automation that keeps pace.</h3>
+            <p>Smart workflows follow up, route demand and free your team to focus on the next patient.</p>
+          </div>
+          <div class="row-art" data-art="roworbit"><canvas role="img" aria-label="Schematic: a small orbit with a key node — the handoff"></canvas></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 BUSINESS RESULT -->
+  <section class="sec chapter" id="result" data-zone="result" data-num="07">
+    <span class="ghost-num" aria-hidden="true">07</span>
+    <div class="ch-head ch-head-center">
+      <p class="ch-eyebrow" data-rv><span class="ch-n">07</span>The outcome</p>
+      <h2 class="ch-title" data-split>More clarity. More consultations.</h2>
+      <p class="ch-sub" data-rv>A shared system for Fotona, your practice and the people searching for care.</p>
+    </div>
+    <div class="tri-wrap" data-rv><canvas id="tri-canvas" role="img" aria-label="Triangle diagram: value flowing between LaserWith, the manufacturer and providers"></canvas></div>
+    <div class="orbit-wrap" data-rv>
+      <canvas id="orbit-canvas" role="img" aria-label="Six growth signals arranged on an orbit: Clarity, Trust, Reach, Demand, Signal and Growth"></canvas>
+    </div>
+    <p class="mantra" data-rv>One system. <b>More people reached.</b></p>
+  </section>
+
+</main>
+
+  <!-- FOOTER -->
+  <footer class="sec" id="contact" data-zone="footer" data-num="07">
+    <div class="hairline glow-line ft-line" aria-hidden="true"></div>
+    <div class="ft-inner">
+      <p class="kicker" data-rv>Ready when you are</p>
+      <h2 class="ch-title" data-split>See what your laser can become.</h2>
+      <div class="hero-ctas" data-rv>
+        <a class="pill pill-solid pill-big" href="mailto:hello@laserwith.com" data-mag>Consultation call</a>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq-track">
+      <span>More clarity · More demand · More consultations ·&nbsp;</span><span>More clarity · More demand · More consultations ·&nbsp;</span>
+    </div></div>
+    <div class="ft-base">
+      <span class="ft-mark" aria-hidden="true"></span>
+      <span class="ft-copy">LaserWith<span class="reg">®</span> — © 2026. All rights reserved.</span>
+      <span class="ft-page" aria-hidden="true">07 / 07</span>
+    </div>
+  </footer>
+</div>
+
+<noscript><style>[data-rv],[data-split] span,.chips li,.card{opacity:1 !important;transform:none !important}#preloader,#cursor{display:none !important}#scrollwrap{position:static !important}</style></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
